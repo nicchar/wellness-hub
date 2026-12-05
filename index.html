@@ -128,7 +128,10 @@ input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;bac
 form{display:flex;gap:10px;flex-wrap:wrap}
 form input{flex:1 1 220px;min-height:50px;border-radius:999px;border:2px solid transparent;padding:0 20px;font:16px Figtree,sans-serif;background:var(--bg);color:var(--ink)}
 .join .btn{background:var(--acc);color:#fff}
-#msg{flex-basis:100%;font-size:15px;min-height:1.5em}
+.sr{position:absolute;left:-9999px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.fine{flex-basis:100%;font-size:13px;line-height:1.5;color:color-mix(in srgb,var(--bg) 70%,var(--ink));margin-top:4px}
+.fine a{color:inherit}
 footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft)}
 footer .wrap{display:flex;gap:14px 28px;flex-wrap:wrap;align-items:center}
 footer .wrap span{margin-left:auto}
@@ -221,8 +224,14 @@ footer .wrap span{margin-left:auto}
 </div></section>
 
 <section class="join band" id="liste"><div class="wrap">
-<div><h2>Der Hunger-Kompass kommt im Januar.</h2><p>7 Tage, 7 kleine Übungen, deinen Hunger wieder kennenzulernen. Kostenlos. Folge WellANNI auf Instagram, dann verpasst du ihn nicht.</p></div>
-<div class="acts"><a class="btn" href="https://www.instagram.com/wellanni_/" rel="noopener">WellANNI auf Instagram</a><a class="btn alt" style="background:transparent;color:var(--bg);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--bg) 40%,transparent)" href="https://play.google.com/store/apps/details?id=com.vitalmetrics.app&amp;referrer=utm_source%3Dwellanni.de%26utm_medium%3Dwebsite%26utm_campaign%3Dindex" rel="noopener">App für Android</a></div>
+<div><h2>Hol dir den Hunger-Kompass.</h2><p>7 Tage, 7 kleine Übungen, deinen Hunger wieder kennenzulernen. Kostenlos, er kommt im Januar. Trag dich ein, dann bekommst du ihn als Erste. Dazu ab und zu neue Rezepte, ohne Spam.</p></div>
+<form method="POST" action="https://eab702f8.sibforms.com/serve/MUIFABlSWVFl5VZ_IYk627tH3ZL8vhEfNVh6l291vUgXBO-nnDN1r706b7xpYp2J3r5otAUIQnjBMnJvdxSO48PqonFUi4eVhchVO4y6Hr0feTcV696X8QD8se5cxs6YB3UwZ2BEQbc2mfSDoEgjrf5YkrlZ_i_fbNOX5BrNsP6YkAmvFoVJGQof7Q1BfT1klAiM1bAt7_FYMPDtzg==">
+<label for="EMAIL" class="sr">E-Mail-Adresse</label><input id="EMAIL" name="EMAIL" type="email" autocomplete="email" placeholder="deine@email.de" required>
+<input type="text" name="email_address_check" value="" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="locale" value="de"><input type="hidden" name="html_type" value="simple">
+<button class="btn" type="submit">Vormerken</button>
+<p class="fine">Mit Klick auf „Vormerken“ willigst du ein, dass ich dir den Hunger-Kompass und gelegentlich Neuigkeiten von WellANNI per E-Mail schicke. Du bekommst zuerst eine Bestätigungsmail. Abmelden geht jederzeit über den Link in jeder E-Mail. Versand über Brevo, mehr in der <a href="datenschutz.html#newsletter">Datenschutzerklärung</a>.</p>
+</form>
 </div></section>
 
 <footer><div class="wrap">
