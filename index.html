@@ -1,157 +1,270 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WellANNI – Gesund essen, leichter fühlen</title>
-<meta name="description" content="Gesund essen, leichter fühlen, gelassener leben: Rezepte mit Wochenplan, Darm und Immunsystem, Bewegung im Alltag, Achtsamkeit und Wissen zu Zyklus und Wechseljahren. Kleine Schritte, die sich in einem halben Jahr zeigen.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WellANNI – Lerne wieder, auf deinen Körper zu hören</title>
+<meta name="description" content="Echtes Essen, Achtsamkeit und ehrliches Wissen mit Quellen. Ohne Kalorienzählen, ohne Hype. Rezepte, Hunger-Kompass und die WellANNI-App.">
 <link rel="canonical" href="https://wellanni.de/">
-<meta property="og:title" content="WellANNI – Echtes Essen mit Genuss">
-<meta property="og:description" content="Gesund essen, leichter fühlen, gelassener leben: Rezepte mit Wochenplan, Darm und Immunsystem, Bewegung im Alltag, Achtsamkeit und Wissen zu Zyklus und Wechseljahren. Kleine Schritte, die sich in einem halben Jahr zeigen.">
-<meta property="og:image" content="https://wellanni.de/img/hero.webp">
-<meta name="theme-color" content="#F3F4EE">
+<meta property="og:title" content="WellANNI – Lerne wieder, auf deinen Körper zu hören">
+<meta property="og:description" content="Echtes Essen, Achtsamkeit und ehrliches Wissen mit Quellen. Ohne Kalorienzählen, ohne Hype.">
+<meta property="og:image" content="https://wellanni.de/img/nicole/kochen.jpg">
+<meta name="theme-color" content="#dfe9d9">
 <meta name="p:domain_verify" content="c04f6af6be05f924b2e9b93d274d0e14"/>
-<link rel="preload" href="fonts/figtree-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"WellANNI","url":"https://wellanni.de/","sameAs":["https://www.instagram.com/wellanni_/","https://de.pinterest.com/wellanni_de/","https://play.google.com/store/apps/details?id=com.vitalmetrics.app"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"WellANNI","url":"https://wellanni.de/","sameAs":["https://www.instagram.com/wellanni_/","https://play.google.com/store/apps/details?id=com.vitalmetrics.app"]}</script>
+<style>
+/* VOICE everyday, warm and calm, honest
+   IDEA a kitchen compass: the hunger scale 1 to 10 is the brand's instrument
+   PICTURE Nicole in the kitchen with a live hunger-compass card; a moving strip of real app dishes
+   COLOUR white ground, deep leaf green ink, sage fields, one apricot accent from oranges and pumpkin
+   TYPE Figtree 800 display + Figtree text (the existing brand face)
+   LAYOUT laptop: title and actions left, photo with compass right; phone: title, photo, actions */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#12201a);
+--ink:light-dark(#1d3327,#eef3ee);
+--soft:light-dark(#4b5f53,#b9c8bd);
+--sage:light-dark(#dfe9d9,#1d3328);
+--sage2:light-dark(#b9cfae,#2a4a38);
+--leaf:light-dark(#3f6b4c,#9cc7a4);
+--acc:light-dark(#e8733a,#f29a63);
+--card:light-dark(#ffffff,#18291f);
+--line:light-dark(#d9e2d5,#2c4335)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,5.2vw,58px);font-weight:700}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,80px);padding-inline:max(5vw,16px)}
+.note{background:var(--acc);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font-weight:700;font-size:21px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo svg{width:28px;height:28px}
+.links{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:500;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font:700 16px Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.main{background:var(--leaf);color:var(--bg)}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--sage2)}
+.btn:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hero{background:var(--sage)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.lead{font-size:19px;color:var(--soft);margin:20px 0 28px;max-width:34em}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:var(--soft)}
+.trust span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--leaf);margin-right:8px;vertical-align:1px}
+.photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.4;background:var(--sage2)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.compass{position:absolute;left:16px;right:16px;bottom:16px;background:var(--card);border-radius:20px;padding:16px 18px;box-shadow:0 10px 30px rgba(20,40,30,.18)}
+.compass b{font-size:15px}
+.compass small{display:block;color:var(--soft);font-size:13px}
+.scale{position:relative;height:14px;border-radius:99px;margin:14px 0 6px;background:linear-gradient(90deg,#e8733a,#f2c46b 30%,#9cc7a4 55%,#3f6b4c 75%,#7a5a8c)}
+.dot{position:absolute;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--card);border:4px solid var(--ink);left:62%;animation:sway 7s ease-in-out infinite}
+@keyframes sway{0%,100%{left:22%}45%,60%{left:64%}}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--soft)}
+.strip{overflow:hidden;padding-block:22px;background:var(--bg);border-block:1px solid var(--line)}
+.track{display:flex;gap:16px;width:max-content;animation:run 60s linear infinite}
+.strip:hover .track{animation-play-state:paused}
+.track a{text-decoration:none;color:inherit}
+.track figure{margin:0;width:230px;flex:none}
+.track img{width:230px;height:140px;object-fit:cover;border-radius:16px}
+.track figcaption{font-size:14px;font-weight:600;margin-top:8px}
+@keyframes run{to{transform:translateX(-50%)}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.pill{background:var(--sage);border-radius:24px;padding:26px}
+.pill .ic{width:44px;height:44px;margin-bottom:14px}
+.pill p{color:var(--soft);margin-top:8px}
+.pill.hype{background:var(--ink);color:var(--bg)}
+.pill.hype p{color:color-mix(in srgb,var(--bg) 78%,var(--ink))}
+.try{background:var(--leaf);color:#fff}
+.try .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.try p{color:#e5efe6;margin-top:14px;font-size:17px}
+.dial{background:#fff;color:#1d3327;border-radius:28px;padding:clamp(20px,3vw,34px)}
+.big{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.big strong{font-size:clamp(56px,8vw,88px);line-height:1;font-weight:700;color:var(--lvl,#3f6b4c)}
+.big span{font-size:22px;font-weight:700}
+input[type=range]{width:100%;height:44px;-webkit-appearance:none;appearance:none;background:transparent;margin:10px 0 0}
+input[type=range]::-webkit-slider-runnable-track{height:14px;border-radius:99px;background:linear-gradient(90deg,#e8733a,#f2c46b 30%,#9cc7a4 55%,#3f6b4c 75%,#7a5a8c)}
+input[type=range]::-moz-range-track{height:14px;border-radius:99px;background:linear-gradient(90deg,#e8733a,#f2c46b 30%,#9cc7a4 55%,#3f6b4c 75%,#7a5a8c)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-10px;border-radius:50%;background:#fff;border:5px solid #1d3327;cursor:grab}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:5px solid #1d3327;cursor:grab}
+.dial .ticks{color:#4b5f53}
+#lvlText,#lvlTip{color:#1d3327}
+#lvlText{margin-top:16px;font-size:17px;min-height:5.2em}
+#lvlTip{margin-top:12px;padding:14px 16px;background:#dfe9d9;border-radius:14px;font-size:15px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+.head p{color:var(--soft);max-width:36em}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:28px}
+.rc{text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.rc img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.rc:hover img{transform:scale(1.04)}
+.rc div{padding:14px 16px 18px}
+.rc p{font-size:14px;color:var(--soft);margin-top:6px}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--leaf);margin-bottom:4px}
+.advent{background:var(--sage)}
+.advent .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.advent img{border-radius:28px;aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.advent ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.advent li{display:flex;justify-content:space-between;gap:12px;background:var(--card);border-radius:14px;padding:12px 16px;font-weight:600}
+.advent li em{font-style:normal;font-weight:500;color:var(--soft);white-space:nowrap}
+.me .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.me img{border-radius:28px;aspect-ratio:4/4.2;object-fit:cover;width:100%;object-position:50% 30%}
+.me p{margin-top:14px;font-size:17px;color:var(--soft)}
+.me .src{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.me .src span{background:var(--sage);border-radius:99px;padding:6px 14px;font-size:14px;font-weight:600}
+.join{background:var(--ink);color:var(--bg)}
+.join .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.join p{margin-top:12px;color:color-mix(in srgb,var(--bg) 75%,var(--ink));font-size:17px}
+form{display:flex;gap:10px;flex-wrap:wrap}
+form input{flex:1 1 220px;min-height:50px;border-radius:999px;border:2px solid transparent;padding:0 20px;font:16px Figtree,sans-serif;background:var(--bg);color:var(--ink)}
+.join .btn{background:var(--acc);color:#fff}
+#msg{flex-basis:100%;font-size:15px;min-height:1.5em}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;gap:14px 28px;flex-wrap:wrap;align-items:center}
+footer .wrap span{margin-left:auto}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero .wrap,.try .wrap,.advent .wrap,.me .wrap,.join .wrap{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}.links{display:none}nav .btn{margin-left:auto}.photo{aspect-ratio:4/3.6}}
+@media(max-width:600px){.hero .wrap{display:flex;flex-direction:column}.hero .txt{display:contents}.hero h1{order:1}.hero .photo{order:2;width:100%}.hero .lead{order:3;margin:4px 0 0}.hero .acts{order:4}.hero .trust{order:5;margin-top:0}}
+@media(max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.track,.dot{animation:none}.rc img{transition:none}}
+</style>
 </head>
 <body>
-<div class="page">
-  <div class="blobs" aria-hidden="true"><span class="blob-a"></span><span class="blob-b"></span><span class="blob-c"></span></div>
-  <div class="shell">
-    <header class="site-header">
-      <a class="logo" href="index.html"><span class="logo-dot" aria-hidden="true"></span>WellANNI</a>
-      <nav class="site-nav">
-        <a class="hide-sm" href="echtes-essen.html">Echtes Essen</a>
-        <a href="index.html#kollektionen">Kollektionen</a>
-        <a class="hide-xs" href="rezepte.html">Rezepte</a>
-      </nav>
-      <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.vitalmetrics.app&amp;referrer=utm_source%3Dwellanni.de%26utm_medium%3Dwebsite%26utm_campaign%3Dindex" target="_blank" rel="noopener"><i class="ph-duotone ph-device-mobile" aria-hidden="true"></i>App holen</a>
-    </header>
+<nav><div class="wrap">
+<a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#3f6b4c"/><path d="M16 6c5 4 6 12 0 20-6-8-5-16 0-20z" fill="#dfe9d9"/><path d="M16 9v15" stroke="#3f6b4c" stroke-width="1.6"/></svg>WellANNI</a>
+<div class="links"><a href="#anders">Warum anders</a><a href="#kompass">Hunger-Kompass</a><a href="#rezepte">Rezepte</a><a href="fakten.html">Fakten</a><a href="ueber-wellanni.html">Über mich</a></div>
+<a class="btn main" href="https://play.google.com/store/apps/details?id=com.vitalmetrics.app&amp;referrer=utm_source%3Dwellanni.de%26utm_medium%3Dwebsite%26utm_campaign%3Dindex" rel="noopener">App holen</a>
+</div></nav>
 
-    <main class="wrap">
-      <section class="hero">
-        <div class="rise">
-          <div class="pill"><span class="pill-dot"></span>Essen · Bewegung · Achtsamkeit</div>
-          <h1>Gesund essen. <span class="grad-text">Leichter fühlen.</span></h1>
-          <p class="lead">WellANNI ist dein Rundum-Paket für einen gesunden Körper und mehr Gelassenheit: echtes Essen mit Wochenplan, ein gutes Bauchgefühl und ein starkes Immunsystem, Bewegung, die in den Alltag passt, kleine Momente nur für dich – und ein entspanntes Verhältnis zu deinem Körper, auch in Zyklus und Wechseljahren. Kleine Schritte, die sich in einem halben Jahr zeigen.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.vitalmetrics.app&amp;referrer=utm_source%3Dwellanni.de%26utm_medium%3Dwebsite%26utm_campaign%3Dindex" target="_blank" rel="noopener">WellANNI App holen</a>
-            <a class="btn btn-ghost" href="#kollektionen">Kollektionen entdecken</a>
-          </div>
-        </div>
-        <div class="rise-late" style="position:relative">
-          <div class="photo photo-portrait"><img src="img/hero.webp" alt="Frau dehnt sich nach dem Laufen im herbstlichen Wald" width="1124" height="613" fetchpriority="high"></div>
-          <div class="float-card">
-            <i class="ph-duotone ph-bowl-food" aria-hidden="true"></i>
-            <div><strong>Heute auf deinem Teller</strong><span>Eiweiß: schon gut dabei · Ballaststoffe: da geht noch was</span></div>
-          </div>
-        </div>
-      </section>
-
-      <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Gesund essen</span><span>Wochenplan</span><span>Satt werden</span><span>Bauchgefühl</span><span>Immunsystem</span><span>Vitamin D</span><span>30 Minuten draußen</span><span>Morgenroutine</span><span>Me-Time</span><span>Gelassenheit</span><span>Zyklus</span><span>Wechseljahre</span><span>Gemeinsam essen</span><span>Echtes Essen</span><span>Gesund essen</span><span>Wochenplan</span><span>Satt werden</span><span>Bauchgefühl</span><span>Immunsystem</span><span>Vitamin D</span><span>30 Minuten draußen</span><span>Morgenroutine</span><span>Me-Time</span><span>Gelassenheit</span><span>Zyklus</span><span>Wechseljahre</span><span>Gemeinsam essen</span><span>Echtes Essen</span></div></div>
-
-      <section class="section" id="kollektionen">
-        <div class="section-head">
-          <h2>Kollektionen</h2>
-          <p>Essen, Bewegung und kleine Auszeiten: Jede Kollektion beginnt mit dem, was du selbst im Alltag tun kannst – erst dann kommt, wo es sinnvoll ist, gezielte Ergänzung.</p>
-        </div>
-        <div class="collection-grid">
-          <a class="collection-card" href="echtes-essen.html" style="animation-delay:0ms">
-            <span class="icon-tile"><i class="ph-duotone ph-bowl-food" aria-hidden="true"></i></span>
-            <div class="kicker">Haltung</div>
-            <h3>Echtes Essen</h3>
-            <p>Eiweiß ohne Pulver, Süße ohne Zucker – und wieder spüren, wann du satt bist.</p>
-            <div class="card-meta"><span>Wissen · 4 Rezepte</span><i class="ph-duotone ph-arrow-right" aria-hidden="true"></i></div>
-          </a>
-          <a class="collection-card" href="darm-immunsystem.html" style="animation-delay:0ms">
-            <span class="icon-tile"><i class="ph-duotone ph-shield-check" aria-hidden="true"></i></span>
-            <div class="kicker">Bauchgefühl</div>
-            <h3>Darm &amp; Immunsystem</h3>
-            <p>Ballaststoffe, Pflanzenvielfalt und Fermentiertes – gut durch die Erkältungszeit.</p>
-            <div class="card-meta"><span>Wissen · 5 Rezepte</span><i class="ph-duotone ph-arrow-right" aria-hidden="true"></i></div>
-          </a>
-          <a class="collection-card" href="bewegung-achtsamkeit.html" style="animation-delay:70ms">
-            <span class="icon-tile"><i class="ph-duotone ph-heartbeat" aria-hidden="true"></i></span>
-            <div class="kicker">Alltag</div>
-            <h3>Bewegung &amp; Achtsamkeit</h3>
-            <p>30 Minuten draußen, ein ruhiger Morgen, Me-Time – und abends nicht mehr ständig naschen.</p>
-            <div class="card-meta"><span>Wissen · Routinen</span><i class="ph-duotone ph-arrow-right" aria-hidden="true"></i></div>
-          </a>
-          <a class="collection-card" href="wechseljahre.html" style="animation-delay:0ms">
-            <span class="icon-tile"><i class="ph-duotone ph-moon" aria-hidden="true"></i></span>
-            <div class="kicker">Lebensphase</div>
-            <h3>Wechseljahre &amp; Perimenopause</h3>
-            <p>Was sich in Körper und Psyche verändert – verstehen und als Teil deines Frauseins annehmen.</p>
-            <div class="card-meta"><span>3 Produkte · 1 Selbsttest</span><i class="ph-duotone ph-arrow-right" aria-hidden="true"></i></div>
-          </a>
-          <a class="collection-card" href="pms-zyklus.html" style="animation-delay:70ms">
-            <span class="icon-tile"><i class="ph-duotone ph-arrows-clockwise" aria-hidden="true"></i></span>
-            <div class="kicker">Zyklus</div>
-            <h3>Zyklus Phasen &amp; PMS</h3>
-            <p>Verstehen statt aushalten – dein Zyklus als Teil von dir, mit Essen für jede Phase.</p>
-            <div class="card-meta"><span>3 Produkte</span><i class="ph-duotone ph-arrow-right" aria-hidden="true"></i></div>
-          </a>
-          <a class="collection-card" href="clean-girl-morgenroutine.html" style="animation-delay:140ms">
-            <span class="icon-tile"><i class="ph-duotone ph-sparkle" aria-hidden="true"></i></span>
-            <div class="kicker">Routine</div>
-            <h3>Morgenroutine &amp; Hautpflege</h3>
-            <p>Schönheit, die auf dem Teller anfängt – ohne Pulver und Kapseln.</p>
-            <div class="card-meta"><span>Teller-Basics · 3 Produkte</span><i class="ph-duotone ph-arrow-right" aria-hidden="true"></i></div>
-          </a>
-          <a class="collection-card" href="selbsttests.html" style="animation-delay:210ms">
-            <span class="icon-tile"><i class="ph-duotone ph-test-tube" aria-hidden="true"></i></span>
-            <div class="kicker">Selbsttests</div>
-            <h3>Selbsttests für zuhause</h3>
-            <p>Orientierung statt Rätselraten, ganz ohne Arzttermin.</p>
-            <div class="card-meta"><span>3 Selbsttests</span><i class="ph-duotone ph-arrow-right" aria-hidden="true"></i></div>
-          </a>
-          <a class="collection-card" href="herbst-winter-immunsystem.html" style="animation-delay:280ms">
-            <span class="icon-tile"><i class="ph-duotone ph-shield-check" aria-hidden="true"></i></span>
-            <div class="kicker">Saison</div>
-            <h3>Herbst &amp; Winter: Dein Immunsystem</h3>
-            <p>Gut vorbereitet in die kalte Jahreszeit — gezielt statt pauschal.</p>
-            <div class="card-meta"><span>3 Produkte</span><i class="ph-duotone ph-arrow-right" aria-hidden="true"></i></div>
-          </a>
-          <a class="collection-card" href="rezepte.html" style="animation-delay:350ms">
-            <span class="icon-tile"><i class="ph-duotone ph-cooking-pot" aria-hidden="true"></i></span>
-            <div class="kicker">Küche</div>
-            <h3>Gesunde Rezepte</h3>
-            <p>Echtes Essen aus der WellANNI-App – mit Nährwerten pro Portion.</p>
-            <div class="card-meta"><span>24 Rezepte</span><i class="ph-duotone ph-arrow-right" aria-hidden="true"></i></div>
-          </a>
-        </div>
-      </section>
-
-      <section class="app-section">
-        <div class="photo photo-square"><img src="img/app.webp" alt="Smartphone mit der WellANNI-App auf dem Küchentisch neben frischem Gemüse" width="1124" height="613" loading="lazy"></div>
-        <div>
-          <h2>Die App kocht mit. Hier lernst du dazu.</h2>
-          <p class="body">In WellANNI planst du deine Woche aus über 200 geprüften Rezepten – passend für deinen Haushalt, mit Einkaufsliste. Du siehst in freundlichen Worten, was dein Teller schon geliefert hat, und hältst im täglichen Check-in fest, wie es dir mit Energie, Schlaf, Bauchgefühl und Stimmung geht. Alles bleibt auf deinem Handy.</p>
-          <ul class="points">
-            <li><span class="icon-tile"><i class="ph-duotone ph-users" aria-hidden="true"></i></span>Wochenplan und Einkaufsliste für den ganzen Haushalt</li>
-            <li><span class="icon-tile"><i class="ph-duotone ph-chart-bar" aria-hidden="true"></i></span>Eiweiß, Ballaststoffe, Kalorien &amp; Co. – dazu Gewicht und Maße im Verlauf</li>
-            <li><span class="icon-tile"><i class="ph-duotone ph-lock-simple" aria-hidden="true"></i></span>Kein Konto, keine Cloud, keine Werbung in der App</li>
-          </ul>
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.vitalmetrics.app&amp;referrer=utm_source%3Dwellanni.de%26utm_medium%3Dwebsite%26utm_campaign%3Dindex" target="_blank" rel="noopener">Im Play Store ansehen</a>
-          <p class="footnote">Für Android. Eine iPhone-Version ist in Planung.</p>
-        </div>
-      </section>
-      <section class="section follow-section">
-        <div class="section-head">
-          <h2>Folge WellANNI</h2>
-          <p>Jede Woche neue Rezepte, kleine Routinen und Wissen vom Teller – auf Instagram als Reels, auf Pinterest zum Merken. Alle bisherigen Fakten findest du unter <a href="fakten.html">WellANNI Fakten</a>. Und falls du noch Geschenkideen suchst: <a href="geschenke-fuer-hobbykoeche.html">Geschenke für Hobbyköche</a> <span style="font-size:12px;opacity:.7">(Werbung)</span>.</p>
-        </div>
-        <div class="share"><a class="share-btn" href="https://www.instagram.com/wellanni_/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5Zm4 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm5-3.2a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z" fill="currentColor"/></svg><span>WellANNI auf Instagram</span></a><a class="share-btn" href="https://de.pinterest.com/wellanni_de/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a6.5 6.5 0 0 0-6.5 6.5c0 4.6 6.5 12.5 6.5 12.5s6.5-7.9 6.5-12.5A6.5 6.5 0 0 0 12 2.5Zm0 9a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z" fill="currentColor"/></svg><span>WellANNI auf Pinterest</span></a></div>
-      </section>
-    </main>
-    <footer class="site-footer">
-      <p>Werbung/Anzeige: Produktempfehlungen auf dieser Seite enthalten Affiliate-Links — kommt ein Kauf über diese Links zustande, erhält WellANNI ggf. eine Provision, für dich entstehen keine Mehrkosten. Als Amazon-Partner verdiene ich an qualifizierten Verkäufen. WellANNI ist kein Medizinprodukt und ersetzt keine ärztliche Beratung, Diagnose oder Behandlung.</p>
-      <p>WellANNI gibt es für Android. Eine iPhone-Version ist in Planung – sobald sie da ist, erfährst du es hier.</p>
-      <p>© 2026 Nicole Doehring · WellANNI · <a href="ueber-wellanni.html">Über WellANNI</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="https://www.instagram.com/wellanni_/" target="_blank" rel="noopener">Instagram</a> · <a href="https://de.pinterest.com/wellanni_de/" target="_blank" rel="noopener">Pinterest</a></p>
-    </footer>
-  </div>
+<header class="hero band" id="top"><div class="wrap">
+<div class="txt">
+<h1>Lerne wieder, auf deinen Körper zu hören.</h1>
+<p class="lead">Echtes Essen, kleine Momente der Achtsamkeit und ehrliches Wissen mit Quellen. Ohne Kalorienzählen, ohne Hype, ohne schlechtes Gewissen.</p>
+<div class="acts"><a class="btn main" href="#kompass">Hunger-Kompass ausprobieren</a><a class="btn alt" href="#rezepte">Rezepte ansehen</a></div>
+<div class="trust"><span>Über 200 Rezepte in der App</span><span>Kein Konto, keine Werbung</span><span>Jede Aussage mit Quelle</span></div>
 </div>
+<div class="photo">
+<img src="img/nicole/kochen.jpg" alt="Nicole schneidet Gemüse in ihrer Küche">
+<div class="compass" aria-hidden="true"><b>Wie hungrig bist du gerade?</b><small>Vor dem Essen kurz nachspüren, nach dem Essen noch einmal.</small>
+<div class="scale"><div class="dot"></div></div>
+<div class="ticks"><span>sehr hungrig</span><span>angenehm satt</span><span>vollgegessen</span></div></div>
+</div>
+</div></header>
+
+<div class="strip" aria-label="Rezepte aus der App"><div class="track" id="track"></div></div>
+
+<section class="band" id="anders"><div class="wrap">
+<h2>Kein weiterer Ernährungsplan. Ein Kompass.</h2>
+<div class="three">
+<div class="pill"><svg class="ic" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="none" stroke="#3f6b4c" stroke-width="3"/><path d="M22 8l5 14-5 14-5-14z" fill="#e8733a"/></svg><h3>Körpersignale statt Kalorien</h3><p>Hunger, Sättigung, Bauchgefühl und Energie. Du lernst, sie wieder zu lesen, statt Zahlen hinterherzulaufen.</p></div>
+<div class="pill"><svg class="ic" viewBox="0 0 44 44"><circle cx="22" cy="24" r="16" fill="#b9cfae"/><circle cx="22" cy="24" r="10" fill="#fff"/><path d="M14 22c3-4 13-4 16 0" stroke="#e8733a" stroke-width="3" fill="none"/></svg><h3>Echtes Essen</h3><p>Rezepte aus dem Supermarkt um die Ecke, mit Wochenplan und Einkaufsliste. Nichts aus der Dose mit Pulver.</p></div>
+<div class="pill hype"><svg class="ic" viewBox="0 0 44 44"><rect x="6" y="6" width="32" height="32" rx="8" fill="#e8733a"/><path d="M14 22l6 6 10-12" stroke="#fff" stroke-width="4" fill="none"/></svg><h3>Hype-Check statt Hype</h3><p>Brauchst du wirklich 30 g Protein zum Frühstück? Was machen Zuckeralkohole mit deinem Bauch? Wir schauen nach, mit Quellen.</p></div>
+</div>
+</div></section>
+
+<section class="try band" id="kompass"><div class="wrap">
+<div>
+<h2>Probier den Hunger-Kompass aus.</h2>
+<p>Bevor du isst: Wo stehst du gerade auf der Skala? Diese eine Frage ist der Anfang. Nach ein paar Tagen erkennst du dein eigenes Muster.</p>
+<p>Den Kompass gibt es bald als kostenloses PDF mit 7 kleinen Übungen.</p>
+</div>
+<div class="dial">
+<div class="big"><strong id="lvlNum">4</strong><span id="lvlName">Leichter Hunger</span></div>
+<label for="lvl" style="position:absolute;left:-9999px">Hungerskala von 1 bis 10</label>
+<input type="range" id="lvl" min="1" max="10" value="4">
+<div class="ticks"><span>1 sehr hungrig</span><span>5 neutral</span><span>10 vollgegessen</span></div>
+<p id="lvlText"></p>
+<p id="lvlTip"></p>
+</div>
+</div></section>
+
+<section class="band" id="rezepte"><div class="wrap">
+<div class="head"><h2>Rezepte, die satt machen.</h2><p>Jedes Rezept mit einem kleinen Körpergefühl-Tipp. Alle Zutaten als Einkaufsliste in der App.</p></div>
+<div class="grid" id="grid"></div>
+<p style="margin-top:24px"><a class="btn alt" href="rezepte.html">Alle Rezepte ansehen</a></p>
+</div></section>
+
+<section class="advent band"><div class="wrap">
+<img src="img/nicole/winter.jpg" alt="Nicole mit Tee, Kerze und Orangen auf dem Sofa">
+<div>
+<h2>Advent ohne schlechtes Gewissen.</h2>
+<p style="margin-top:14px;color:var(--soft);font-size:17px">Plätzchen im Dezember sind kein Rückfall, sie sind Dezember. Unsere Weihnachtsrezepte kommen ohne Haushaltszucker und ohne Süßstoff aus. Die Süße kommt aus Früchten und ein wenig Honig.</p>
+<ul>
+<li>Lebkuchen-Kugeln ohne Backen <em>auf Instagram</em></li>
+<li>Saftige Hafer-Lebkuchen <em>auf Instagram</em></li>
+<li>Nusslebkuchen auf Oblaten <em>auf Instagram</em></li>
+<li>Apfelmus selbst gemacht <em>auf Instagram</em></li>
+</ul>
+<p style="margin-top:18px"><a class="btn main" href="https://www.instagram.com/wellanni_/" rel="noopener">Zu den Rezepten auf Instagram</a></p>
+</div>
+</div></section>
+
+<section class="me band" id="ich"><div class="wrap">
+<img src="img/nicole/wochenplan.jpg" alt="Nicole schreibt den Wochenplan am Küchentisch">
+<div>
+<h2>Hallo, ich bin Nicole.</h2>
+<p>Mama und Gründerin von WellANNI. Mit WellANNI soll sich Essen wieder einfach anfühlen: kochen, satt werden, sich wohlfühlen.</p>
+<p>Ich verspreche dir keine Wunder. Ich lese nach, frage nach und zeige dir, woher etwas kommt, damit du selbst entscheiden kannst.</p>
+<p style="margin-top:14px"><a href="ueber-wellanni.html">Mehr über WellANNI</a> · <a href="fakten.html">Alle Fakten mit Quellen</a></p>
+<div class="src"><span>DGE</span><span>Verbraucherzentrale</span><span>BfR</span><span>Studien</span></div>
+</div>
+</div></section>
+
+<section class="join band" id="liste"><div class="wrap">
+<div><h2>Der Hunger-Kompass kommt im Januar.</h2><p>7 Tage, 7 kleine Übungen, deinen Hunger wieder kennenzulernen. Kostenlos. Folge WellANNI auf Instagram, dann verpasst du ihn nicht.</p></div>
+<div class="acts"><a class="btn" href="https://www.instagram.com/wellanni_/" rel="noopener">WellANNI auf Instagram</a><a class="btn alt" style="background:transparent;color:var(--bg);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--bg) 40%,transparent)" href="https://play.google.com/store/apps/details?id=com.vitalmetrics.app&amp;referrer=utm_source%3Dwellanni.de%26utm_medium%3Dwebsite%26utm_campaign%3Dindex" rel="noopener">App für Android</a></div>
+</div></section>
+
+<footer><div class="wrap">
+<a href="https://www.instagram.com/wellanni_/">Instagram</a>
+<a href="https://play.google.com/store/apps/details?id=com.vitalmetrics.app">App für Android</a>
+<a href="rezepte.html">Rezepte</a><a href="fakten.html">Fakten</a>
+<a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a>
+<span>© 2026 WellANNI</span>
+</div></footer>
+
+<script>
+{
+const R=[
+["rezept-kuerbis-pasta-salbei","Kürbis-Pasta mit Salbei","Abendessen","Riech am Salbei, bevor er in die Pfanne kommt."],
+["rezept-rote-linsensuppe","Rote Linsensuppe","Suppe","Eine Suppe, die nach zwei Stunden noch nachwirkt."],
+["rezept-linsen-dal-spinat","Linsen-Dal mit Spinat","Abendessen","Warm, mild und lange sättigend."],
+["rezept-bratapfel-hafer-nuss","Bratapfel mit Hafer und Nuss","Süßes","Süß ohne Zuckerberg. Wie viel Süße brauchst du wirklich?"],
+["rezept-shakshuka","Shakshuka","Brunch","Langsam essen, mit Brot zum Tunken."],
+["rezept-buddha-bowl-kichererbsen","Buddha Bowl mit Kichererbsen","Mittag","Viele Farben, viele Pflanzen, ohne zu zählen."],
+["rezept-kichererbsen-gruenkohl-eintopf","Kichererbsen-Grünkohl-Eintopf","Winter","Ein Topf für kalte Abende."],
+["rezept-ruehrei-raeucherlachs","Rührei mit Räucherlachs","Frühstück","Wie lange hält es dich bis mittags satt?"],
+["rezept-lachs-auf-spinatbett","Lachs auf Spinatbett","Abendessen","Einfach, schnell, eine Pfanne."],
+["rezept-halloumi-rosenkohl-eintopf","Halloumi-Rosenkohl-Eintopf","Winter","Rosenkohl, der auch Skeptikerinnen schmeckt."]];
+const card=r=>`<a class="rc" href="${r[0]}.html"><img src="img/rezepte/${r[0]}.jpg" alt="${r[1]}" loading="lazy"><div><span class="tag">${r[2]}</span><h3>${r[1]}</h3><p>${r[3]}</p></div></a>`;
+document.getElementById('grid').innerHTML=R.slice(0,8).map(card).join('');
+const fig=r=>`<a href="${r[0]}.html" tabindex="-1"><figure><img src="img/rezepte/${r[0]}.jpg" alt="" loading="lazy"><figcaption>${r[1]}</figcaption></figure></a>`;
+document.getElementById('track').innerHTML=R.map(fig).join('')+R.map(fig).join('');
+const L=[
+["Sehr hungrig","Zittrig, gereizt, Kopf wird leer. Jetzt greift man oft zum Erstbesten.","Iss bald etwas Einfaches. Nächstes Mal früher hinspüren.","#e8733a"],
+["Sehr hungrig","Der Magen meldet sich deutlich, die Konzentration lässt nach.","Ein guter Moment für eine richtige Mahlzeit, nicht für Snacks im Gehen.","#e8733a"],
+["Hungrig","Klarer Hunger, du freust dich aufs Essen.","Ideal, um mit dem Essen zu beginnen.","#e69a3c"],
+["Leichter Hunger","Erste Signale, aber noch kein Druck.","Gute Zeit, um zu planen oder zu kochen.","#c9a43c"],
+["Neutral","Weder hungrig noch satt.","Lust auf Essen? Frag dich: Ist es Hunger oder etwas anderes, Langeweile, Müdigkeit, Stress?","#7aa37f"],
+["Leicht satt","Der erste Hunger ist weg.","Kurz Gabel ablegen und nachspüren. Magst du noch?","#5d9168"],
+["Angenehm satt","Zufrieden, leicht, voller Energie.","Hier aufzuhören fühlt sich oft am besten an, auch nach einer Stunde noch.","#3f6b4c"],
+["Satt","Gut gefüllt, mehr wäre zu viel.","Spätestens jetzt aufhören. Der Rest schmeckt morgen auch.","#3f6b4c"],
+["Sehr satt","Der Bund drückt, man wird müde.","Kein Drama. Merk dir, was dazu geführt hat: schnell gegessen, abgelenkt, zu großer Teller?","#7a5a8c"],
+["Vollgegessen","Unangenehm voll, schwer.","Sei freundlich zu dir. Ein Spaziergang und ein Glas Wasser helfen. Morgen ist ein neuer Tag.","#7a5a8c"]];
+const s=document.getElementById('lvl');
+const show=()=>{const v=+s.value,x=L[v-1];document.getElementById('lvlNum').textContent=v;document.getElementById('lvlName').textContent=x[0];document.getElementById('lvlText').textContent=x[1];document.getElementById('lvlTip').textContent='Tipp: '+x[2];document.querySelector('.dial').style.setProperty('--lvl',x[3]);};
+s.addEventListener('input',show);show();
+}
+</script>
 </body>
 </html>
